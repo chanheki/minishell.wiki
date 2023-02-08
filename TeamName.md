@@ -1,5 +1,4 @@
 MYSQL_ROOT_PASSWORD=p@$$w0rd123
-
 MYSQL_DATABASE=jiphyeonjeon
 
 MYSQL_USER=root
