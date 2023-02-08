@@ -1,4 +1,5 @@
 MYSQL_ROOT_PASSWORD=p@$$w0rd123
+
 MYSQL_DATABASE=jiphyeonjeon
 
 MYSQL_USER=root
@@ -27,4 +28,4 @@ NAVER_BOOK_SEARCH_CLIENT_ID = naver_book_search_id
 
 NAVER_BOOK_SEARCH_SECRET = nbssnbss
 
-NATION_LIBRARY_KEY = 19b9689292b566b4a70bb5803ba42203b8e3151d03770428ecf1934feafefc89
+NATION_LIBRARY_KEY = nation_library_key_nation_library_key_nation_library_key_nation_
