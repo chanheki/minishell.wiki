@@ -1,7 +1,3 @@
-# minishell
-Teamname : https://42library.kr/
-
-
 # Commit Message Format
 All Commit Message Format **MUST** meet this Text Format:
 
