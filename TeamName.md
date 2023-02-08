@@ -1,16 +1,31 @@
 MYSQL_ROOT_PASSWORD=p@$$w0rd123
+
 MYSQL_DATABASE=jiphyeonjeon
+
 MYSQL_USER=root
-MYSQL_PASSWORD=Qwertyu1!
+
+MYSQL_PASSWORD=p@$$w0rd123!
+
 DB_SCHEMA=42library
+
 MODE=local
+
 NODE_ENV=development
-CLIENT_ID=3da1b7c5c9f2c9b6088e7dd7d0f6280dc30b9efd02a6129a96c8935348f3816f
-CLIENT_SECRET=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
+
+CLIENT_ID=client_id_client_id_client_id_client_id_client_id_client_id_cli
+
+CLIENT_SECRET=client_secret_client_secret_client_secret_client_secret_client_secret_cli
+
 REDIRECT_URL=http://localhost:3000
+
 CLIENT_URL=http://localhost:4242
-BOT_USER_OAUTH_ACCESS_TOKEN=xoxb-3329266210-2012177674038-IMvlPaT9hkH1AZhG6QfDvfdf
+
+BOT_USER_OAUTH_ACCESS_TOKEN=bot_user_oauth_access_token_bot_user_oauth_access_toke
+
 JWT_SECRET=secret
-NAVER_BOOK_SEARCH_CLIENT_ID = kwY45dwPB4zmKalURLu9
-NAVER_BOOK_SEARCH_SECRET = YTmIAGS8L2
+
+NAVER_BOOK_SEARCH_CLIENT_ID = naver_book_search_id
+
+NAVER_BOOK_SEARCH_SECRET = nbssnbss
+
 NATION_LIBRARY_KEY = 19b9689292b566b4a70bb5803ba42203b8e3151d03770428ecf1934feafefc89
