@@ -1,0 +1,38 @@
+# 모듈
+- 프롬프트 (1일): chanheki
+	- 프롬프트 실행
+	- 프롬프트 종료
+- 히스토리 (1일): chanheki
+	- 히스토리 등록
+	- 히스토리 삭제
+	- 히스토리 탐색
+- 파싱 (7일): yena
+	- syntax error 검사
+		- 따옴표
+		- |
+		- 리다이렉션
+		- $
+		- here_doc
+		- ;
+	- [command] [option] [arguments] 분리하여 반환
+		- char *command
+		- char *option
+		- char **arguments
+- 시그널 핸들링 (2일): chanheki
+	- Ctrl + Z: SIGSTOP; 프로세스 중단
+		- 새로운 줄에 새로운 프롬프트 표시
+	- Ctrl + \: SIGQUIT; core dump를 남기고 프로세스 종료	
+	- Ctrl + D: EOF; 터미널이 입력 상태이고, 라인의 맨 처음일 때에만 작동('\0'을 STDIN에 입력)
+		- 쉘 종료
+- 에러 핸들링 (1일): yena
+	- 에러에 따른 종료 with exit code
+- 실행부 (9일)
+	- *here_doc
+	- *redirection
+	- *execve
+	- echo [-n]
+	- cd
+	- pwd
+	- export
+	- unset
+	- env
