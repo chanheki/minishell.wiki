@@ -2,7 +2,7 @@
 All Commit Message Format **MUST** meet this Text Format:
 
 ```
-[:<Emoji>:][<Type>[(<Scope>)]:] <Message>
+[:<Emoji>(Optional):][<Type>[(<Scope>)]:] <Message>
 (Optional)[<BLANK LINE>]
 (Optional)[<Message Body>]
 (Optional)[<BLANK LINE>]
