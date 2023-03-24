@@ -18,6 +18,7 @@ All Commit Message Format **MUST** meet this Text Format:
 | `feature`     | for new feature implementing commit (equal `new`) |
 | `update`      | for update commit |
 | `bug`         | for bug fix commit |
+| `hotfix`      | for immediate bug fix commit |
 | `security`    | for security issue fix commit |
 | `performance` | for performance issue fix commit |
 | `improvement` | for backwards-compatible enhancement commit |
